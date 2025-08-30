@@ -195,17 +195,3 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
-
-## 📝 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
-## 💖 Support
-
-If you find this project helpful, please give it a ⭐ on GitHub!
-
----
-
-**Built with ❤️ by [Sahand Ghavidel](https://github.com/sahandghavidel)**
-
-_Demonstrating modern full-stack development with AI integration, completely free to build and deploy._
